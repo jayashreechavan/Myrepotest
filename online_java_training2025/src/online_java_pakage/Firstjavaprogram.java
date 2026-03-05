@@ -7,6 +7,7 @@ public class Firstjavaprogram {
 System.out.println("jayashree");// comment is single line
 System.out.println("yudhajit");
 
+System.out.println("yudhajit1");
 
 	}
 
